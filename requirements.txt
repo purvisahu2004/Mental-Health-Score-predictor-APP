@@ -4,3 +4,7 @@ pydantic
 joblib
 pandas
 scikit-learn
+pytest
+httpx
+
+#https://drive.google.com/file/d/10mffnP8ANQvFnpnjk-tRb2ScF9HKomnu/view?usp=drive_link
